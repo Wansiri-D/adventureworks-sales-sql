@@ -8,7 +8,7 @@ Open **`adventureworks_sales_sql.ipynb`**. It is both the program and the report
 ## What you need
 - SQL Server with the backup `AdventureWorks2025.bak` restored as the database **AdventureWorks2025**
 - **ODBC Driver 18 for SQL Server**
-- Python (tested with Python 3.14)
+- Python 3.14.7 (the version I used; requirements.txt is made for this version)
 
 ## Install the Python packages
 ```bash
